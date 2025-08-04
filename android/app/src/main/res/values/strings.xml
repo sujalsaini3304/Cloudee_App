@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Cloudee</string>
+    <string name="build_config_package">com.cloudee</string>
+</resources>
