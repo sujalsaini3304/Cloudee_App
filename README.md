@@ -5,8 +5,8 @@
 
 # Code to run in VS Code Cli or Window Powershell
 # Deleting previous cache and junks 
-- Remove-Item -Recurse -Force android\build
-- Remove-Item -Recurse -Force android\.gradle
+-<pre> Remove-Item -Recurse -Force android\build</pre>
+-<pre> Remove-Item -Recurse -Force android\.gradle</pre>
 - npx react-native clean (optional)
 
 # Action from the project root directory
