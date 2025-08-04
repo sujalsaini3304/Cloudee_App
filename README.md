@@ -1,4 +1,4 @@
-![Cloudee_App_Logo]("public/cloudStorageIcon.png")
+![Cloudee_App_Logo](public/cloudStorageIcon.png)
 # It is an android application created by the react native cli 
 # latest running version of Cloudee - v1.0.2
 # latest running codebase of Cloudee - 3
